@@ -29,7 +29,7 @@ When you release the button, pin reads HIGH → LED turns OFF.
 ###   }
 ### }
 
-![image](https://github.com/user-attachments/assets/fc092811-d1ea-48d1-8071-f36252ab6fda)
+![image](https://github.com/user-attachments/assets/6cde1dd1-701e-450f-8e77-4cee7a8aff85)
 
 ## 🔍 Line-by-Line Explanation
 
