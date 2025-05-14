@@ -20,15 +20,15 @@ You can send commands to the Arduino (like typing "on" or "off" as in your earli
 
 # CODE
 
-### void setup()
-### {
-###    Serial.begin(9600);
-### }
+### `void setup()`
+### `{`
+###    `Serial.begin(9600); // Initializes serial communication at 9600 bits per second`
+### `}`
 
-### void loop()
-### {
-###  Serial.println("hello");
-### }
+### `void loop()`
+### `{`
+###    `Serial.println("hello"); // Sends the text "hello" to the Serial Monitor repeatedly`
+### `}`
 
 ***
 
@@ -49,4 +49,26 @@ Serial.println("hello"); sends the string "hello" to the Serial Monitor and move
 ***
 
 ![image](https://github.com/user-attachments/assets/48e2a72d-19e6-4a61-9551-cf5f6c800b60)
+
+
+
+***
+
+
+***
+
+
+ explanation for your updated Arduino code using Serial.print() instead of Serial.println():
+
+### `void setup()`
+### `{`
+###    `Serial.begin(9600);`
+### `}`
+
+### `void loop()`
+### `{`
+###    `Serial.print("hello");`
+### `}`
+
+![image](https://github.com/user-attachments/assets/607883c5-e031-4161-b570-61b4542137e2)
 
