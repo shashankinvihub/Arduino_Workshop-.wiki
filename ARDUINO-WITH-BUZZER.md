@@ -48,3 +48,6 @@ delay(500);
 ***
 
 ***
+# 🔊 Beeping a Buzzer Every 2 Seconds with Arduino
+This project makes a buzzer turn ON for 2 seconds, then OFF for 2 seconds, repeating forever. It demonstrates how to control timing using the delay() function.
+
