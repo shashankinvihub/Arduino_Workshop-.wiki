@@ -104,3 +104,62 @@ delay(2000);
 # 🎼 Buzzer Playing Increasing Frequencies (Tones) with Arduino
 
 This version plays five increasing tones, each for 0.5 seconds, with a short delay between them.
+
+## CODE
+
+### #define BUZZER_PIN 8
+
+### void setup() {
+###   pinMode(BUZZER_PIN, OUTPUT); // Set buzzer pin as OUTPUT
+### }
+
+### void loop() {
+###   tone(BUZZER_PIN, 200); // Play 200 Hz
+###   delay(500);
+
+###   tone(BUZZER_PIN, 400); // Play 400 Hz
+###   delay(500);
+
+###   tone(BUZZER_PIN, 600); // Play 600 Hz
+###   delay(500);
+
+###   tone(BUZZER_PIN, 800); // Play 800 Hz
+###   delay(500);
+
+###   tone(BUZZER_PIN, 1000); // Play 1000 Hz
+###   delay(500);
+
+###   noTone(BUZZER_PIN); // Stop buzzer
+###   delay(2000);        // Pause before repeating
+### }
+
+
+
+
+![image](https://github.com/user-attachments/assets/dae4da0a-0e0b-48c2-8afa-29b9b50ba6df)
+
+## 🔍 Line-by-Line Explanation
+#define BUZZER_PIN 8
+🏷️ Defines pin 8 as BUZZER_PIN for cleaner code.
+
+pinMode(BUZZER_PIN, OUTPUT);
+⚙️ Sets the buzzer pin as output.
+
+tone(BUZZER_PIN, 200);
+🔊 Starts playing a 200 Hz tone on pin 8.
+
+delay(500);
+⏱️ Waits 0.5 seconds while tone plays.
+
+... Repeats for 400 Hz, 600 Hz, 800 Hz, and 1000 Hz.
+
+noTone(BUZZER_PIN);
+❌ Stops the buzzer.
+
+delay(2000);
+⏸️ Adds a pause before the sequence restarts.
+
+## 🔌 Buzzer Wiring (for Arduino UNO)
+
+![image](https://github.com/user-attachments/assets/fdd5dbaf-a084-4f4b-861c-9eb4890747e2)
+
