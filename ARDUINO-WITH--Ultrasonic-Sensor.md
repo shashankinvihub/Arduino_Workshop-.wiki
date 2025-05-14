@@ -86,3 +86,5 @@ Breadboard (optional)
 ## 🔌 Wiring Guide
 
 ![image](https://github.com/user-attachments/assets/0e2b5424-f10e-4ceb-8cd8-1b513692e351)
+
+![WhatsApp Image 2025-05-14 at 3 22 13 AM](https://github.com/user-attachments/assets/0a886c58-4fea-414a-b875-ddf9b63ec762)
