@@ -100,3 +100,7 @@ delay(2000);
 ***
 
 ***
+
+# 🎼 Buzzer Playing Increasing Frequencies (Tones) with Arduino
+
+This version plays five increasing tones, each for 0.5 seconds, with a short delay between them.
