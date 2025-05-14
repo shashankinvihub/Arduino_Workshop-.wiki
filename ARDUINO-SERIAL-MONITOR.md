@@ -19,12 +19,34 @@ You can send commands to the Arduino (like typing "on" or "off" as in your earli
 
 
 # CODE
+
+### void setup()
+### {
+###    Serial.begin(9600);
+### }
+
+### void loop()
+### {
+###  Serial.println("hello");
+### }
+
+***
+
+# 🔍 Line-by-line Explanation:
 void setup()
-{
-   Serial.begin(9600); // Initializes serial communication at 9600 bits per second
-}
+
+This function runs once when the Arduino starts.
+
+Serial.begin(9600); initializes serial communication between the Arduino and your computer at a baud rate of 9600 bits per second.
 
 void loop()
-{
-   Serial.println("hello"); // Sends the text "hello" to the Serial Monitor repeatedly
-}
+
+This function runs continuously in a loop.
+
+Serial.println("hello"); sends the string "hello" to the Serial Monitor and moves to a new line each time.
+
+
+***
+
+![image](https://github.com/user-attachments/assets/48e2a72d-19e6-4a61-9551-cf5f6c800b60)
+
