@@ -25,6 +25,8 @@ It works like this:
 ![image](https://github.com/user-attachments/assets/3364a775-e703-4d4a-a30b-29a4b6929ab1)
 
 
+***
+
 ## Code
 ### #include <Servo.h>
 
@@ -46,6 +48,9 @@ It works like this:
 ###     delay(15);
 ###   }
 ### }
+
+
+***
 
 ## Code to rotate the Servo fixed number of times
 
