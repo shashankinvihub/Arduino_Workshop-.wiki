@@ -26,23 +26,51 @@ It works like this:
 
 
 ## Code
-> #include <Servo.h>
+### #include <Servo.h>
 
-> Servo servo;             // Create a servo object
+### Servo servo;             // Create a servo object
 
-> void setup() {
->   servo.attach(11);
-> }
+### void setup() {
+###   servo.attach(11);
+### }
 
-> void loop() {
->   // scan from 0 to 180 degrees
->   for (int angle = 0; angle < 180; angle++) {
->     servo.write(angle);
->     delay(15);
->   }
->   // now scan back from 180 to 0 degrees
->   for (int angle = 180; angle > 0; angle--) {
->     servo.write(angle);
->     delay(15);
->   }
-> }
+### void loop() {
+###   // scan from 0 to 180 degrees
+###   for (int angle = 0; angle < 180; angle++) {
+###     servo.write(angle);
+###     delay(15);
+###   }
+###   // now scan back from 180 to 0 degrees
+###   for (int angle = 180; angle > 0; angle--) {
+###     servo.write(angle);
+###     delay(15);
+###   }
+### }
+
+## Code to rotate the Servo fixed number of times
+
+### #include <Servo.h>
+
+### Servo servo;             // Create a servo object
+
+### void setup() {
+###   servo.attach(11);
+
+###   for(int i=0;i<10;i++)
+###   {
+###   // scan from 0 to 180 degrees
+###   for (int angle = 0; angle < 180; angle++) {
+###     servo.write(angle);
+###     delay(5);
+###   }
+###   // now scan back from 180 to 0 degrees
+###   for (int angle = 180; angle > 0; angle--) {
+###     servo.write(angle);
+###     delay(5);
+###   }
+###   }
+### }
+
+### void loop() {
+
+### }
